@@ -1,11 +1,23 @@
+# Crystal generated files
+/docs/
+/lib/
+/bin/
+/.shards/
+
+# Crystal build artifacts
+*.dwarf
+
+# Dependencies lock file (uncomment if you want to track it)
+# /shard.lock
+
+# IDE/Editor specific
 .DS_Store
-.rvmrc
-doc
-Gemfile.lock
-github-test.rb
-pkg
-profile*.html
-rdoc
+*.swp
+*.swo
+*~
+
+# Test artifacts
 *.sqlite3
-*.gem
-.ruby-*
+
+# Profile output
+profile*.html
